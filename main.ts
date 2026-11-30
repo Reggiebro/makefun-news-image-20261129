@@ -110,7 +110,8 @@ function makeImage(): Uint8Array {
   panel(buf, 340, 'CLIMATE & DISASTERS', ['STORMS AND FLOODS HIT', 'AID TEAMS MOBILIZE'], [36, 92, 88]);
   panel(buf, 520, 'ECONOMY', ['MARKETS WATCH INFLATION', 'ENERGY PRICES IN FOCUS'], [96, 74, 34]);
   panel(buf, 700, 'TECH & AI', ['AI RULES UNDER DEBATE', 'NEW TOOLS SHIP FAST'], [34, 72, 120]);
-  drawText(buf, 60, 940, 'GENERATED PROGRAMMATICALLY FOR MAKE.FUN', [185, 196, 210], 2);
+  drawText(buf, 60, 920, 'DATE: 29 NOV 2026', [200, 210, 225], 2);
+  drawText(buf, 60, 950, 'PROGRAMMATIC PNG - NO NETWORK', [170, 185, 205], 2);
   return buf;
 }
 
